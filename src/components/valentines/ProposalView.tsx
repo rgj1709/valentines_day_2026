@@ -44,8 +44,7 @@ export default function ProposalView({ onYesClick }: { onYesClick: () => void })
         </Button>
         <Button
           size="lg"
-          variant="outline"
-          className="w-32"
+          className="w-32 bg-lilac-no text-lilac-no-foreground hover:bg-lilac-no/90"
           style={noPosition}
           onMouseEnter={moveButton}
           onClick={moveButton}
