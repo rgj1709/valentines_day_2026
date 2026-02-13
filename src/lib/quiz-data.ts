@@ -8,19 +8,25 @@ export type Memory = {
 
 export const memories: Memory[] = [
   {
-    imageUrl: 'https://picsum.photos/seed/paris-eiffel/800/600',
+    imageUrl: '/memories/bombay-brasserie.jpg',
+    correctLocation: 'Bombay Brasserie',
+    correctYear: '2018',
+    dataAiHint: 'couple restaurant',
+  },
+  {
+    imageUrl: '/memories/paris.jpg',
     correctLocation: 'Paris',
     correctYear: '2022',
     dataAiHint: 'eiffel tower night',
   },
   {
-    imageUrl: 'https://picsum.photos/seed/rome-colosseum/800/600',
+    imageUrl: '/memories/rome.jpg',
     correctLocation: 'Rome',
     correctYear: '2023',
     dataAiHint: 'colosseum italy',
   },
   {
-    imageUrl: 'https://picsum.photos/seed/maldives-beach/800/600',
+    imageUrl: '/memories/maldives.jpg',
     correctLocation: 'Maldives',
     correctYear: '2021',
     dataAiHint: 'beach sunset couple',
