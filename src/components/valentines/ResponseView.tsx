@@ -6,6 +6,7 @@ import GeneratedResponse from "./GeneratedResponse";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Heart, RotateCw } from "lucide-react";
+import PhotoGrid from "./PhotoGrid";
 
 export default function ResponseView() {
   const [key, setKey] = useState(0);
@@ -40,6 +41,8 @@ export default function ResponseView() {
             <RotateCw className={`mr-2 h-4 w-4 ${isPending ? 'animate-spin' : ''}`} />
             {isPending ? "Generating..." : "Generate Another"}
         </Button>
+
+        <PhotoGrid />
     </div>
   );
 }
