@@ -15,19 +15,6 @@ import { google } from 'googleapis';
 // after they have completed the OAuth2 flow.
 const OAUTH2_ACCESS_TOKEN = process.env.GOOGLE_PHOTOS_ACCESS_TOKEN || 'YOUR_ACCESS_TOKEN';
 
-const oauth2Client = new google.auth.OAuth2(
-  process.env.GOOGLE_CLIENT_ID,
-  process.env.GOOGLE_CLIENT_SECRET
-);
-
-// In a real app, you would set credentials on the client like this:
-// oauth2Client.setCredentials({ access_token: OAUTH2_ACCESS_TOKEN });
-
-const photoslibrary = google.photoslibrary({
-  version: 'v1',
-  auth: oauth2Client,
-});
-
 export async function fetchValentinePhotos() {
   // Check if a real access token is available.
   // The check is simple for this example.
@@ -44,8 +31,18 @@ export async function fetchValentinePhotos() {
     ];
   }
 
+  const oauth2Client = new google.auth.OAuth2(
+    process.env.GOOGLE_CLIENT_ID,
+    process.env.GOOGLE_CLIENT_SECRET
+  );
+
   // Set the credentials for the API call.
   oauth2Client.setCredentials({ access_token: OAUTH2_ACCESS_TOKEN });
+
+  const photoslibrary = google.photoslibrary({
+    version: 'v1',
+    auth: oauth2Client,
+  });
   
   try {
     const response = await photoslibrary.mediaItems.search({
