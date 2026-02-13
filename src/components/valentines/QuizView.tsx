@@ -7,27 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Heart } from 'lucide-react';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { AnimatePresence, motion } from 'framer-motion';
-
-const memories = [
-  {
-    imageUrl: 'https://picsum.photos/seed/paris-eiffel/800/600',
-    correctLocation: 'Paris',
-    correctYear: '2022',
-    dataAiHint: 'eiffel tower night',
-  },
-  {
-    imageUrl: 'https://picsum.photos/seed/rome-colosseum/800/600',
-    correctLocation: 'Rome',
-    correctYear: '2023',
-    dataAiHint: 'colosseum italy',
-  },
-  {
-    imageUrl: 'https://picsum.photos/seed/maldives-beach/800/600',
-    correctLocation: 'Maldives',
-    correctYear: '2021',
-    dataAiHint: 'beach sunset couple',
-  },
-];
+import { memories } from '@/lib/quiz-data';
 
 export default function QuizView() {
   const [currentIndex, setCurrentIndex] = useState(0);
