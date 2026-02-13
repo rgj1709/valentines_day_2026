@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import ProposalView from "@/components/valentines/ProposalView";
-import QuizView from "@/components/valentines/QuizView";
+import ConfirmationView from "@/components/valentines/ConfirmationView";
 import { AnimatePresence, motion } from "framer-motion";
 
 export default function Home() {
@@ -24,13 +24,13 @@ export default function Home() {
           </motion.div>
         ) : (
           <motion.div
-            key="quiz"
+            key="confirmation"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7 }}
             className="w-full h-full flex items-center justify-center"
           >
-            <QuizView />
+            <ConfirmationView />
           </motion.div>
         )}
       </AnimatePresence>
