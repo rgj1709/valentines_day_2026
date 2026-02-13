@@ -14,6 +14,12 @@ export const memories: Memory[] = [
     dataAiHint: 'couple restaurant',
   },
   {
+    imageUrl: '/memories/isb.jpg',
+    correctLocation: 'ISB',
+    correctYear: '2019',
+    dataAiHint: 'couple formal lights',
+  },
+  {
     imageUrl: '/memories/paris.jpg',
     correctLocation: 'Paris',
     correctYear: '2022',
