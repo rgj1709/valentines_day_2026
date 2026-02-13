@@ -8,13 +8,13 @@ export type Memory = {
 
 export const memories: Memory[] = [
   {
-    imageUrl: '/memories/bombay-brasserie.jpg',
+    imageUrl: 'https://picsum.photos/seed/bombay/800/600',
     correctLocation: 'Bombay Brasserie',
     correctYear: '2018',
     dataAiHint: 'couple restaurant',
   },
   {
-    imageUrl: '/memories/isb.jpg',
+    imageUrl: 'https://picsum.photos/seed/isb/800/600',
     correctLocation: 'ISB',
     correctYear: '2019',
     dataAiHint: 'couple formal lights',
