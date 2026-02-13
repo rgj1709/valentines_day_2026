@@ -44,7 +44,7 @@ export default function ProposalView({ onYesClick }: { onYesClick: () => void })
         </Button>
         <Button
           size="lg"
-          variant="secondary"
+          variant="outline"
           className="w-32"
           style={noPosition}
           onMouseEnter={moveButton}
